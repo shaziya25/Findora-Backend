@@ -1,0 +1,30 @@
+
+# Maven
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+application-local.properties
+
+# Uploaded user files
+uploads/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
